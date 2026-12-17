@@ -2,11 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://imoveiswebb.com.br/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image><image:loc>https://imoveiswebb.com.br/fotos/chacara-mirandas-1.jpg</image:loc></image:image>
     <image:image><image:loc>https://imoveiswebb.com.br/fotos/sobrado-fachada.jpg</image:loc></image:image>
     <image:image><image:loc>https://imoveiswebb.com.br/fotos/santarita-fachada.jpg</image:loc></image:image>
     <image:image><image:loc>https://imoveiswebb.com.br/fotos/arvoredo-ilustracao.jpg</image:loc></image:image>
     <image:image><image:loc>https://imoveiswebb.com.br/fotos/eduardo.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://imoveiswebb.com.br/parque-arvoredo/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image><image:loc>https://imoveiswebb.com.br/fotos/arvoredo-ilustracao.jpg</image:loc></image:image>
+    <image:image><image:loc>https://imoveiswebb.com.br/fotos/arvoredo-obras.jpg</image:loc></image:image>
   </url>
 </urlset>
